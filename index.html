@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Club de Ajedrez | CETis 128</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f4ef;
+            color: #010507;
+        }
+        header {
+            background: #580202;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 34px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #1b1502;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        nav {
+            background: #5f0202;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 15px;
+            gap: 8px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(206, 160, 10);
+            padding: 12px 18px;
+            border-radius: 5px;
+            transition: 0.3s;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            background: #000000;
+            color: #af0a12;
+        }
+
+        /* PORTADA */
+        .portada {
+            min-height: 390px;
+            background: linear-gradient(
+                120deg,
+                #eee9e9,
+                #dde5ee
+            );
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+            color: white;
+        }
+
+        .portada-contenido {
+            max-width: 750px;
+        }
+
+        .portada h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .portada p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #e5e7eb;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #d6b45c;
+            color: #6b0202;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .boton:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+        .contenedor {
+            max-width: 1100px;
+            margin: auto;
+            padding: 55px 20px;
+        }
+
+        .titulo {
+            text-align: center;
+            color: #530303;
+            font-size: 29px;
+            margin-bottom: 18px;
+        }
+
+        .linea {
+            width: 75px;
+            height: 4px;
+            background: #c9a646;
+            margin: 0 auto 35px;
+            border-radius: 5px;
+        }
+
+        .descripcion {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.9;
+            font-size: 17px;
+            color: #555;
+        }
+
+        /* TARJETAS */
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-bottom: 4px solid #b98a09;
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-6px);
+        }
+
+        .tarjeta .icono {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .tarjeta h3 {
+            color: #172b4d;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .frase {
+            background: #e8dfc7;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .frase h2 {
+            color: #172b4d;
+            font-size: 25px;
+            font-style: italic;
+        }
+
+        .frase p {
+            margin-top: 12px;
+            color: #806b39;
+        }
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        footer span {
+            color: #d6b45c;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            .portada h2 {
+                font-size: 30px;
+            }
+
+            nav a {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo"></div>
+
+        <h1>CLUB DE AJEDREZ</h1>
+
+        <p>CETis 128 | Nogales, Sonora</p>
+    </header>
+    <nav>
+        <a href="index.html">Menu</a>
+        <a href="inicio.html">Inicio</a>
+        <a href="inscripcion.html">Inscribete</a>
+        <a href="galeria.html">Galería</a>
+    </nav>
+
+    <section class="portada">
+
+        <div class="portada-contenido">
+
+            <p>
+                Bienvenido al Club de Ajedrez del CETis 128.
+                Un espacio para aprender, convivir y desarrollar
+                habilidades 
+            </p>
+            <video width="650" height="500" controls>
+    <source src="ches.mp4.mp4">  
+
+</video>
+
+        </div>
+
+    </section>
+    <section class="contenedor">
+
+        <h2 class="titulo">¿Quiénes somos?</h2>
+
+        <div class="linea"></div>
+
+        <p class="descripcion">
+            Somos un club escolar dedicado al aprendizaje y la
+            práctica del ajedrez dentro del CETis 128. Nuestro propósito es crear un ambiente donde
+            los estudiantes puedan desarrollar su pensamiento
+            lógico y aprender a razonar.
+            <br><br>
+        </p>
+
+    </section>
+
+    <section class="contenedor">
+
+        <h2 class="titulo">¿Qué encontrarás en nuestro club?</h2>
+
+        <div class="linea"></div>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <div class="icono"></div>
+                <h3>Aprendizaje</h3>
+                <p>
+                    Aprende desde los movimientos básicos
+                    hasta estrategias y jugadas más avanzadas.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono"></div>
+                <h3>Competencias</h3>
+                <p>
+                    Pon a prueba tus conocimientos y participa
+                    en partidas y torneos escolares.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono"></div>
+                <h3>Convivencia</h3>
+                <p>
+                    Conoce compañeros con tus mismos intereses
+                    y comparte tu pasión por el ajedrez.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono"></div>
+                <h3>Desarrollo mental</h3>
+                <p>
+                    Mejora tu concentración, paciencia,
+                    memoria y capacidad para resolver problemas.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="frase">
+
+    
+
+        <p>Club de Ajedrez - CETis 128</p>
+
+
+    </section>
+
+    <footer>
+
+        <p>
+            <span>Club de Ajedrez CETis 128</span>
+        </p>
+
+        <p>H. Nogales, Sonora, México.</p>
+
+    </footer>
+
+</body>
+</html>
+

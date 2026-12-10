@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción - Club de Ajedrez CETis 128</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f4ef;
+            margin: 0;
+            color: #263238;
+        }
+
+        header {
+            background: #580303;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            color: #d6b45c;
+        }
+
+        nav {
+            background: #4d0505;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #d6b45c;
+        }
+
+        .contenedor {
+            max-width: 650px;
+            background: white;
+            margin: 35px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        h2 {
+            text-align: center;
+            color: #172b4d;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 13px;
+            background: #c9a646;
+            border: none;
+            border-radius: 6px;
+            color: #4e0303;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #000000;
+            color: white;
+        }
+
+        .video {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #570404;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1> Club de Ajedrez</h1>
+        <p>CETis 128 | Nogales, Sonora</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="galeria.html">Galería</a>
+        <a href="inscripcion.html">Inscripciones</a>
+        <a href="alumnos.html">Alumnos Inscritos</a>
+    </nav>
+
+    <div class="contenedor">
+
+        <h2>Formulario de inscripción</h2>
+
+        <p style="text-align:center;">
+        </p>
+
+
+        <form  id="miForm" action="#" method="post">
+
+            <label>Nombre completo:</label>
+            <input type="text" name="nombre"
+                   placeholder="Escribe tu nombre" required>
+
+            <label>Semestre:</label>
+            <select name="semestre" required>
+                <option value="">Selecciona tu semestre</option>
+                <option>Primero</option>
+                <option>Segundo</option>
+                <option>Tercero</option>
+                <option>Cuarto</option>
+                <option>Quinto</option>
+                <option>Sexto</option>
+            </select>
+
+            <label>Grupo:</label>
+            <input type="text" name="grupo"
+                   placeholder="Ejemplo: A, B, C" required>
+
+            <label>Correo electrónico:</label>
+            <input type="email" name="correo"
+                   placeholder="ejemplo@correo.com" required>
+
+            <label>¿Sabes jugar ajedrez?</label>
+            <select name="experiencia" required>
+                <option value="">Selecciona una opción</option>
+                <option>Sí, tengo experiencia</option>
+                <option>Conozco lo básico</option>
+                <option>No, quiero aprender</option>
+            </select>
+
+            <label>¿Por qué quieres entrar al club?</label>
+            <textarea name="motivo" rows="4"
+                      placeholder="Escribe tu respuesta..."></textarea>
+
+            <button type="submit">Enviar inscripción</button>
+
+        </form>
+
+    </div>
+
+<script>
+  document.getElementById("miForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const nombre = document.getElementById("nombre").value;
+    localStorage.setItem("nombreUsuario", nombre);
+    window.location.href = "alumnos.html";
+  });
+</script>
+
+
+    <div class="video">
+
+        <h2>Aprende un poco sobre ajedrez</h2>
+
+        <p>
+            Mira este espacio para conocer más sobre
+            las estrategias y el mundo del ajedrez.
+        </p>
+
+        <iframe
+            src=""
+            title="Video de ajedrez"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+    <footer>
+        <p>Club de Ajedrez CETis 128</p>
+        <p>Nogales, Sonora, México | 2026</p>
+    </footer>
+
+</body>
+</html>
